@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Анимации</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f0f0f0;
+        }
+        h1 {
+            color: #333;
+        }
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: blue;
+            margin: 20px 0;
+            animation: slide 2s infinite;
+        }
+        @keyframes slide {
+            0% { transform: translateX(0); }
+            50% { transform: translateX(100px); }
+            100% { transform: translateX(0); }
+        }
+        .fade {
+            opacity: 1;
+            animation: fadeInOut 3s infinite;
+        }
+        @keyframes fadeInOut {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.3; }
+        }
+        p {
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <h1>Анимации в HTML/CSS</h1>
+    
+    <p>Анимация - это изменение свойств элемента со временем.</p>
+    
+    <h2>Пример 1: Движение</h2>
+    <div class="box"></div>
+    <p>Квадрат движется влево-вправо.</p>
+    
+    <h2>Пример 2: Полупрозрачность</h2>
+    <div class="fade">
+        <p>Этот текст мигает.</p>
+    </div>
+    
+    <h2>Как это работает?</h2>
+    <p>CSS keyframes позволяют задать начало, конец и промежуточные состояния анимации.</p>
+    <p>animation свойство применяет анимацию к элементу.</p>
+</body>
+</html>

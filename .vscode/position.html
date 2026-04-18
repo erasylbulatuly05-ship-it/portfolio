@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body { height: 2000px; font-family: sans-serif; }
+
+        /* 1. FIXED — Всегда на виду, приклеен к экрану */
+        .fixed {
+            position: fixed;
+            top: 10px; right: 10px;
+            background: lightcoral;
+            padding: 10px;
+        }
+
+        /* 2. STATIC — Обычный блок, идет по порядку */
+        .static {
+            position: static;
+            background: lightgrey;
+            margin: 20px 0;
+            padding: 10px;
+        }
+
+        /* 3. RELATIVE — Сдвинут относительно своего места */
+        .relative {
+            position: relative;
+            top: 20px; left: 30px;
+            background: lightblue;
+            padding: 10px;
+            height: 100px;
+        }
+
+        /* 4. ABSOLUTE — Летает внутри "Relative" родителя */
+        .absolute {
+            position: absolute;
+            bottom: 5px; right: 5px;
+            background: gold;
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="fixed">Я FIXED</div>
+
+    <div class="static">Я STATIC</div>
+
+    <div class="relative">
+        Я RELATIVE
+        
+        <div class="absolute">Я ABSOLUTE</div>
+    </div>
+
+    <p style="margin-top: 50px;">Проскролли вниз.</p>
+
+</body>
+</html>

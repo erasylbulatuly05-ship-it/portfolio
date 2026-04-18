@@ -1,0 +1,140 @@
+section {
+    border: 2px solid black;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+section {
+    background-color: black;
+    color: rgb(44, 199, 163);
+}
+
+a {
+    color: green;
+}
+a:hover {
+    color: rgba(1, 162, 194, 0.848);
+}
+section:hover {
+    background-color: rgba(255, 255, 255, 0.848);
+    color: rgb(255, 0, 0);
+}
+header {
+    background-color: black;
+    text-align: center;
+    border: 2px solid black;
+    font-size: 2em;
+    margin-bottom: 20px;
+        color: rgb(44, 199, 163);
+
+}
+header:hover {
+    color: rgb(255, 0, 0);
+    background-color: rgba(255, 255, 255, 0.848);
+}
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    75% { transform: translateX(5px); }
+}
+
+header:hover {
+    animation: shake 0.5s ;
+}
+section:hover {
+    animation: shake 0.5s ;
+}
+button {
+    background-color: black;
+    color: rgb(44, 199, 163);
+    border: 1px solid rgb(44, 199, 163);
+    border-radius: 15px;
+    padding: 10px 20px;
+    font-size: 1em;
+    cursor: pointer;
+}
+button:hover {
+    background-color: rgba(255, 255, 255, 0.848);
+    color: rgb(255, 0, 0);
+    animation: shake 0.5s infinite;
+    border-color: black;
+}
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0 20px 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: radial-gradient(circle at top left, rgba(44, 199, 163, 0.15), transparent 40%),
+                radial-gradient(circle at bottom right, rgba(1, 162, 194, 0.2), transparent 35%),
+                #111;
+    color: rgb(44, 199, 163);
+    transition: background 0.4s ease, color 0.4s ease;
+}
+
+section {
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+header {
+    padding: 20px;
+    border-radius: 12px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+a {
+    text-decoration: none;
+    transition: color 0.25s ease, border-bottom-color 0.25s ease;
+    border-bottom: 1px dashed rgba(44, 199, 163, 0.65);
+}
+
+a:hover {
+    border-bottom-color: rgba(1, 162, 194, 0.848);
+}
+
+button {
+    transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease, border-color 0.25s ease;
+}
+
+button:hover {
+    transform: scale(1.03);
+}
+
+button:hover {
+    outline: none;
+}
+
+footer {
+    margin-top: 30px;
+    padding: 20px;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.5);
+    color: rgb(44, 199, 163);
+    border-radius: 12px;
+    border: 1px solid rgba(44, 199, 163, 0.35);
+}
+
+@media (max-width: 700px) 
+    body {
+        padding: 10px;
+    }
+
+    header {
+        font-size: 1.6em;
+    }
+
+    button {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    section {
+        margin: 15px 0;
+        padding: 15px;
+    }
+    
